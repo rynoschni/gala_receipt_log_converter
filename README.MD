@@ -1,0 +1,1 @@
+Use PyInstall to wrap into a desktop version
